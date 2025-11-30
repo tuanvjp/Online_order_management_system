@@ -1,0 +1,5 @@
+﻿  main.cpp
+  MockData.cpp
+C:\Users\NGUYEN TUAN\source\repos\Project20\MockData.cpp(11,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Generating Code...
+  Project20.vcxproj -> C:\Users\NGUYEN TUAN\source\repos\Project20\x64\Debug\Project20.exe
